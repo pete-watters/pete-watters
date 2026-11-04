@@ -39,7 +39,7 @@ Three years on [Leather](https://leather.io) at [Trust Machines](https://trustma
 **Frontend:** TypeScript · React · Next.js · React Native · Expo · Panda CSS · Tailwind · Radix · Storybook
 **Across the stack:** Python · FastAPI · Node.js · Cloudflare Workers · Supabase · CI/CD
 **AI:** LLM observability · Langfuse · agent-assisted development
-**Web3:** Bitcoin · Stacks · sBTC · Solana · Sui · EVM · viem/wagmi · MetaMask · WalletConnect
+**Web3:** Bitcoin · Stacks · sBTC · Solana · EVM
 **Tooling:** Playwright · Cypress · Maestro · Vitest · TDD
 
 ## Previously
