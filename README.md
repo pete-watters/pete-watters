@@ -44,7 +44,7 @@ Three years on [Leather](https://leather.io) at [Trust Machines](https://trustma
 
 ## Previously
 
-[Newcode](https://www.newcode.ai/) · [Trust Machines](https://trustmachines.co) · [Qredo](https://www.qredo.com) · [Kraken · Cryptowatch](https://www.kraken.com) · [Xapo](https://www.xapo.com) · [Bank of America](https://www.bankofamerica.com/) · [Fidelity](https://www.fidelity.com)
+[Trust Machines](https://trustmachines.co) · [Qredo](https://www.qredo.com) · [Kraken · Cryptowatch](https://www.kraken.com) · [Xapo](https://www.xapo.com) · [Bank of America](https://www.bankofamerica.com/) · [Fidelity](https://www.fidelity.com)
 
 ## Links
 
