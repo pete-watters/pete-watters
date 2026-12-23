@@ -1,4 +1,4 @@
-![Pete Watters, Product Engineer](https://petewatters.ie/img/og-v2.png)
+![Pete Watters, Product Engineer](https://petewatters.ie/img/og-v3.png)
 
 🌐 **[petewatters.ie](https://petewatters.ie)**
 
@@ -10,20 +10,13 @@ Product engineer, 20+ years building for the web and the last decade in fintech 
 
 Products I design and ship end to end:
 
-- **Stackr**: a self-custodial cross-chain portfolio terminal (BTC · ETH · SOL · Stacks). Client-side, no backend, custom SVG charts. → [case study](https://petewatters.ie/work/stackr/)
+- **Stackr**: a self-custodial cross-chain portfolio terminal (BTC · ETH · SOL · Stacks). Next.js on Cloudflare Workers, custom SVG charts. → [case study](https://petewatters.ie/work/stackr/)
 - **SimplyFPL**: a real-time Fantasy Premier League product, built solo. Edge-served on Cloudflare Workers and Durable Objects. → [case study](https://petewatters.ie/work/simplyfpl/)
-- **[petewatters.ie](https://petewatters.ie)**: this site. An Astro PWA with build-time on-chain data, including a live GitHub graph and a Solana-NFT avatar. → [source](https://github.com/pete-watters/portfolio-pwa)
-
-## Latest writing
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-→ more at **[petewatters.ie/blog](https://petewatters.ie/blog)**
+- **[petewatters.ie](https://petewatters.ie)**: this site. Built with Astro and static-rendered, with a live GitHub contribution graph fetched at build time. → [case study](https://petewatters.ie/work/portfolio-pwa/)
 
 ## Notable open-source contributions
 
-Three years on [Leather](https://leather.io) at [Trust Machines](https://trustmachines.co), an open-source, self-custodial Bitcoin and Stacks wallet. I shipped Leather's first mobile app in React Native and Expo, reaching 1,850+ monthly active users within three months, and was a core team member on the Hiro to Leather rebrand.
+Three years on [Leather](https://leather.io) at [Trust Machines](https://trustmachines.co), an open-source, self-custodial Bitcoin and Stacks wallet. I was a core engineer on Leather's first mobile app in React Native and Expo, which reached 1,850+ monthly active users within three months of launch, and a core team member on the Hiro to Leather rebrand.
 
 - **Monorepo and shared UI packages**: set up `packages/ui` so the extension and mobile app share one component library. [leather-io/mono#161](https://github.com/leather-io/mono/pull/161)
 - **Cross-platform feature packages**: one feature package serving two surfaces, 152 files. [leather-io/mono#1837](https://github.com/leather-io/mono/pull/1837)
